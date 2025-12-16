@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>شرح CSS للمبتدئين</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>شرح CSS للمبتدئين</h1>
+
+  <h2>ما هي CSS؟</h2>
+  <p>
+    CSS هي اختصار لـ Cascading Style Sheets، وهي تستخدم لتصميم وتنسيق صفحات الويب.
+    من خلالها نتحكم بالألوان، الخطوط، الهوامش، وحجم العناصر المختلفة.
+  </p>
+
+  <hr>
+
+  <h2>تغيير اللون والخط</h2>
+  <p>
+    يمكننا تغيير لون النص والخط باستخدام الخاصيات color وfont-family.
+  </p>
+  <pre>
+p {
+  color: red;
+  font-family: Arial, sans-serif;
+}
+  </pre>
+
+  <hr>
+
+  <h2>تغيير الخلفية</h2>
+  <p>
+    نستخدم background-color لتغيير لون خلفية عنصر معين.
+  </p>
+  <pre>
+div {
+  background-color: #f1c40f;
+  padding: 10px;
+}
+  </pre>
+
+  <div>
+    هذا مثال على div بلون خلفية أصفر.
+  </div>
+
+  <hr>
+
+  <h2>الروابط في CSS</h2>
+  <p>
+    يمكننا تغيير لون الرابط عند المرور عليه باستخدام hover.
+  </p>
+  <pre>
+a {
+  color: blue;
+}
+a:hover {
+  color: green;
+}
+  </pre>
+
+  <a href="https://www.google.com">رابط تجريبي</a>
+
+  <hr>
+
+  <h2>الجداول</h2>
+  <p>يمكن تزيين الجداول باستخدام CSS:</p>
+  <pre>
+table {
+  border-collapse: collapse;
+}
+th, td {
+  border: 1px solid black;
+  padding: 5px;
+}
+th {
+  background-color: blue;
+  color: white;
+}
+  </pre>
+
+  <table>
+    <tr>
+      <th>الاسم</th>
+      <th>العمر</th>
+    </tr>
+    <tr>
+      <td>أحمد</td>
+      <td>20</td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <h2>الأزرار</h2>
+  <p>تغيير شكل الزر عند المرور عليه:</p>
+  <pre>
+button {
+  background-color: green;
+  color: white;
+}
+button:hover {
+  background-color: lightgreen;
+}
+  </pre>
+
+  <button>زر تجريبي</button>
+
+</body>
+</html>
